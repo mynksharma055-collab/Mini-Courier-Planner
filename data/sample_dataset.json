@@ -1,0 +1,70 @@
+
+{
+  "capacity": 25,
+  "locations": {
+    "0": "Central Hub",
+    "1": "Sector 14",
+    "2": "Cyber City",
+    "3": "Sohna Road",
+    "4": "Golf Course Road",
+    "5": "Udyog Vihar"
+  },
+  "parcels": [
+    {
+      "parcel_id": "P101",
+      "destination": 1,
+      "weight": 8,
+      "value": 100,
+      "priority_tier": 1,
+      "deadline_hours": 5
+    },
+    {
+      "parcel_id": "P102",
+      "destination": 2,
+      "weight": 12,
+      "value": 120,
+      "priority_tier": 2,
+      "deadline_hours": 8
+    },
+    {
+      "parcel_id": "P103",
+      "destination": 5,
+      "weight": 7,
+      "value": 110,
+      "priority_tier": 1,
+      "deadline_hours": 3
+    },
+    {
+      "parcel_id": "P104",
+      "destination": 3,
+      "weight": 10,
+      "value": 90,
+      "priority_tier": 3,
+      "deadline_hours": 10
+    },
+    {
+      "parcel_id": "P105",
+      "destination": 4,
+      "weight": 5,
+      "value": 55,
+      "priority_tier": 2,
+      "deadline_hours": 6
+    },
+    {
+      "parcel_id": "P106",
+      "destination": 2,
+      "weight": 9,
+      "value": 80,
+      "priority_tier": 1,
+      "deadline_hours": 7
+    }
+  ],
+  "graph": {
+    "0": {"1": 5, "2": 8, "3": 12, "4": 10, "5": 7},
+    "1": {"0": 5, "2": 4, "3": 9},
+    "2": {"0": 8, "1": 4, "4": 3, "5": 6},
+    "3": {"0": 12, "1": 9, "4": 5},
+    "4": {"0": 10, "2": 3, "3": 5, "5": 4},
+    "5": {"0": 7, "2": 6, "4": 4}
+  }
+}
